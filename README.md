@@ -3,7 +3,7 @@
 Code for producing consolidated historical exchange rate data from a variety of
 sources.
 
-See <http://thedatahub.org/dataset/exchange-rates>
+See http://thedatahub.org/dataset/exchange-rates
 
 Instructions
 ============
@@ -19,4 +19,3 @@ Then do:
     python run.py
 
 Result will be at data/consolidated.csv.
-
