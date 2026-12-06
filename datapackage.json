@@ -19,5 +19,6 @@
   ],
   "resources": [],
   "version": "0.1.0",
-  "status": "stub"
+  "status": "stub",
+  "upkeep": {"mode": "frozen", "snapshot": "2026-12-06"}
 }
