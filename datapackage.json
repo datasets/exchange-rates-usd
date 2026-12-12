@@ -1,7 +1,7 @@
 {
   "name": "exchange-rates-usd",
-  "title": "Historical Exchange Rates (USD)",
-  "description": "Metadata for generating consolidated historical exchange rates versus USD from source dumps.",
+  "title": "Exchange rates against the US dollar (no data: see exchange-rates)",
+  "description": "This page holds no data. For daily, monthly and yearly exchange rates against the US dollar, use the exchange-rates dataset at datahub.io/core/exchange-rates.",
   "profile": "data-package",
   "licenses": [
     {
@@ -20,5 +20,8 @@
   "resources": [],
   "version": "0.1.0",
   "status": "stub",
-  "upkeep": {"mode": "frozen", "snapshot": "2026-12-06"}
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-06"
+  }
 }
